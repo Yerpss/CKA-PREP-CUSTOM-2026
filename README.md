@@ -25,7 +25,7 @@ Each question lives in its own folder with bash files:
 2. Clone this repo inside the environment:
 
    ```
-   git clone <your-fork-url> ~/CKA-PREP-CUSTOM-2026
+   git clone https://github.com/Yerpss/CKA-PREP-CUSTOM-2026.git ~/CKA-PREP-CUSTOM-2026
    cd ~/CKA-PREP-CUSTOM-2026
    ```
 3. Run a question setup by number:
